@@ -1,4 +1,7 @@
- /* ===== GLOBAL STYLES ===== */
+/* ===== RESET STYLES ===== */
+* { box-sizing: border-box; }
+
+/* ===== GLOBAL STYLES ===== */
  body {
    background-color: #FFF8E7;
  }
