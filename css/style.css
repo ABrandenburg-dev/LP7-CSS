@@ -1,0 +1,65 @@
+ body {
+   background-color: #FFF8E7;
+ }
+
+/* ===== SKIP NAVIGATION ===== */
+a {
+   color: #7A3B10;
+ }
+
+/* ===== HEADER ===== */
+ p {
+   color: #3A2418;
+   font-size: 1rem;
+   line-height: 1.6;
+   font-weight: bold;
+ }
+ul {
+   color: #7A3B10;
+ }
+
+/* ===== HERO ===== */
+section#hero{
+   background-color: #6B4423;
+ }
+h1 {
+   color: #FFFFFF;
+   font-size: 2.5rem;
+   text-align: center;
+ }
+p#hero {
+   color: #FFFFFF;
+   font-size: 1.125rem; 
+   line-height: 1.6; 
+   text-align: center;
+ }
+
+ /* ===== ABOUT, SCHEDULE SECTION ===== */
+ 
+h2{
+  color: #6B4423; 
+  font-size: 1.8rem;
+ }
+ h3{
+  color: #6B4423; 
+  font-size: 1.3rem;
+  font-style: italic;
+ }
+p{
+  color: #3A2418; 
+  font-size: 1rem; 
+  line-height: 1.6;
+ }
+ul{
+  color: black
+ }
+
+/* ===== REGISTRATION FORM ===== */
+section#register{
+  background-color: #F3E5D0;
+}
+form{ 
+  border: 2px solid #6B4423; 
+  border-radius: 8px; 
+  padding: 1.5rem;
+}
