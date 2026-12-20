@@ -1,4 +1,4 @@
-/* ===== RESET STYLES ===== */
+/* ===== BOX SIZING RESET ===== */
 * { box-sizing: border-box; }
 
 /* ===== GLOBAL STYLES ===== */
@@ -28,7 +28,9 @@ a {
  }
 
 /* ===== HEADER ===== */
- p {
+
+
+p {
    color: #3A2418;
    font-size: 1rem;
    line-height: 1.6;
@@ -39,7 +41,7 @@ ul {
  }
 
 /* ===== HERO ===== */
-section#hero{
+section.hero{
    background-color: #6B4423;
  }
 h1 {
@@ -47,7 +49,7 @@ h1 {
    font-size: 2.5rem;
    text-align: center;
  }
-p#hero {
+p.hero {
    color: #FFFFFF;
    font-size: 1.125rem; 
    line-height: 1.6; 
@@ -61,7 +63,7 @@ ul{
  }
 
 /* ===== REGISTRATION FORM ===== */
-section#register{
+section.register{
   background-color: #F3E5D0;
 }
 form{ 
